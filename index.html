@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Propose Day — For Mrs. Rathore</title>
+  <style>
+    body {
+      background: radial-gradient(circle at top, #0f1226, #060816);
+      color: #f5f7ff;
+      font-family: Georgia, "Times New Roman", serif;
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .card {
+      max-width: 800px;
+      padding: 30px 18px 44px;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      color: #ffd1ea;
+      font-size: 36px;
+      margin-bottom: 10px;
+      text-shadow: 0 0 14px rgba(255, 122, 182, .7);
+      letter-spacing: .6px;
+    }
+
+    .us {
+      width: 210px;
+      height: 210px;
+      object-fit: cover;
+      border-radius: 26px;
+      border: 3px solid rgba(255, 182, 213, 0.95);
+      box-shadow: 0 0 30px rgba(255, 182, 213, .95);
+      margin: 10px auto 18px;
+      animation: float 4s ease-in-out infinite, glow 2.2s ease-in-out infinite alternate;
+      background: #111;
+      display: block;
+    }
+
+    @keyframes float {
+      0%,100%{ transform: translateY(0); }
+      50%{ transform: translateY(-10px); }
+    }
+    @keyframes glow {
+      from { box-shadow: 0 0 18px rgba(255, 182, 213, .6); }
+      to   { box-shadow: 0 0 36px rgba(255, 182, 213, 1); }
+    }
+
+    .line {
+      opacity: 0;
+      transform: translateY(12px);
+      animation: reveal .9s ease forwards;
+      font-size: 20px;
+      line-height: 1.7;
+      color: #e7e9ff;
+      margin: 10px 0;
+      text-shadow: 0 0 8px rgba(150, 160, 255, .25);
+    }
+    .line strong { color: #ffd1ea; }
+
+    @keyframes reveal {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .l1 { animation-delay: .4s; }
+    .l2 { animation-delay: 1.2s; }
+    .l3 { animation-delay: 2.0s; }
+    .l4 { animation-delay: 2.8s; }
+    .l5 { animation-delay: 3.6s; }
+    .l6 { animation-delay: 4.4s; }
+    .l7 { animation-delay: 5.2s; }
+    .l8 { animation-delay: 6.0s; }
+
+    .final {
+      margin-top: 22px;
+      font-size: 26px;
+      color: #fff1f8;
+      text-shadow:
+        0 0 12px rgba(255, 122, 182, .9),
+        0 0 28px rgba(255, 122, 182, .8),
+        0 0 46px rgba(255, 122, 182, .7);
+      opacity: 0;
+      animation: finalGlow 1.2s ease forwards;
+      animation-delay: 6.8s;
+      letter-spacing: .6px;
+    }
+
+    @keyframes finalGlow {
+      from { opacity: 0; transform: translateY(10px) scale(.98); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .footer {
+      margin-top: 14px;
+      font-size: 18px;
+      color: #ffd1ea;
+      text-shadow: 0 0 10px rgba(255, 122, 182, .45);
+    }
+
+    .tap {
+      font-size: 14px;
+      color: #9aa6ff;
+      margin-top: 8px;
+    }
+
+    /* ✨ Soft sparkles */
+    .sparkle {
+      position: fixed;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffffff, rgba(255,255,255,0));
+      opacity: .9;
+      filter: blur(0.5px);
+      animation: twinkle 5s linear infinite;
+      z-index: 1;
+      pointer-events: none;
+    }
+    @keyframes twinkle {
+      0%   { transform: translateY(0) scale(.6); opacity: .2; }
+      50%  { opacity: .9; }
+      100% { transform: translateY(-900px) scale(1.1); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- sparkles container -->
+  <div id="sparkles"></div>
+
+  <div class="card">
+    <h1>Happy Propose Day, Mrs. Rathore 🤍</h1>
+
+    <img src="us.jpg" alt="Us" class="us" />
+
+    <div class="line l1">For the girl my heart already chose…</div>
+
+    <div class="line l2">
+      I don’t want today to be about asking you something new.  
+      I want it to be about reminding you of something real.
+    </div>
+
+    <div class="line l3">
+      <strong>I choose you.</strong>  
+      Not because it’s Propose Day—  
+      but because my heart does it every day.
+    </div>
+
+    <div class="line l4">
+      I choose you in my quiet moments,  
+      in my loud happiness,  
+      in the days I’m strong  
+      and the days I need you.
+    </div>
+
+    <div class="line l5">
+      And in those nights when your voice puts my restless mind to sleep,  
+      that’s when I know… my calm lives in you.
+    </div>
+
+    <div class="line l6">
+      You’re not a chapter in my life,  
+      you’re the story I want to keep writing.
+    </div>
+
+    <div class="line l7">
+      So here I am, proposing to you again—  
+      not because I’m unsure…  
+      but because I’m sure of <strong>you</strong>.
+    </div>
+
+    <div class="line l8">
+      Stay with me.  
+      Choose me the way I choose you.
+    </div>
+
+    <!-- ✨ Final glowing line -->
+    <div class="final">I choose you. Always. 🤍</div>
+
+    <div class="footer">— Yours, always. Mr. Rathore ❤️</div>
+    <div class="tap">Tap anywhere to play our song 🎵</div>
+  </div>
+
+  <!-- 🎵 Hindi song -->
+  <audio id="bgm" loop>
+    <source src="Rakhlo Tum Chupaake Arpit Bala (pagalall.com).mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // Play music on first tap (mobile-friendly)
+    document.body.addEventListener('click', function playOnce() {
+      const music = document.getElementById("bgm");
+      music.play().catch(()=>{});
+      document.body.removeEventListener('click', playOnce);
+    }, { once: true });
+
+    // Generate soft sparkles
+    const sparkleBox = document.getElementById('sparkles');
+    function spawnSparkle() {
+      const s = document.createElement('div');
+      s.className = 'sparkle';
+      s.style.left = Math.random() * window.innerWidth + 'px';
+      s.style.bottom = '-10px';
+      s.style.animationDuration = (Math.random() * 2 + 4) + 's';
+      s.style.width = s.style.height = (Math.random() * 3 + 4) + 'px';
+      sparkleBox.appendChild(s);
+      setTimeout(() => s.remove(), 6000);
+    }
+    setInterval(spawnSparkle, 450);
+  </script>
+
+</body>
+</html>
